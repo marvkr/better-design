@@ -40,6 +40,12 @@ Ask your agent:
 
 > Use Better Design to build a settings page with my project's design system, then review it for accessibility and consistency.
 
+## Try it on Glama
+
+[![Better Design MCP server](https://glama.ai/mcp/servers/marvkr/better-design/badges/score.svg)](https://glama.ai/mcp/servers/marvkr/better-design)
+
+The [Glama listing](https://glama.ai/mcp/servers/marvkr/better-design) lets you browse the server's tools, check its quality score and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before you install it.
+
 ## Install a design system with shadcn
 
 Every design system is also a shadcn registry. Browse them at [better-design.com/design-systems](https://better-design.com/design-systems), then install one component:
